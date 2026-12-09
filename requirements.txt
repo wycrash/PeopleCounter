@@ -1,0 +1,7 @@
+# Intel Mac (x86_64): PyTorch 2.3+ no longer publishes wheels for this CPU.
+# ultralytics on macOS also needs numpy 1.x.
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+ultralytics==8.3.40
+opencv-python==4.10.0.84
